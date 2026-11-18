@@ -94,68 +94,43 @@ Stretch Features (Optional)
   - User selects the "Add Subject" or "Choose Subject" option.
     => The app displays available subjects or allows the user to create a new subject.
   - User selects a subject when creating a flashcard.
+    => The flashcard is saved under the selected subject.
+  - User selects a subject from their collection.
+    => The app displays flashcards associated with that subject.
 
-=> The flashcard is saved under the selected subject.
+- Flip Flashcards to Reveal Answers
+  - User opens a saved flashcard.
+    => The app displays the question on the front of the flashcard.
+  - User taps the flashcard or selects the "Flip Card" button.
+    => The flashcard flips to reveal the corresponding answer.
+  - User selects the "Next" button.
+    => The app displays the next flashcard.
 
-User selects a subject from their collection.
+- Take Multiple-Choice Practice Quizzes
+  - User selects the "Practice Quiz" option.
+    => The app retrieves quiz questions from the Open Trivia Database API.
+  - User selects a quiz category and difficulty level.
+    => The app displays questions based on the selected options.
+  - User selects an answer from the multiple-choice options.
+    => The app indicates whether the selected answer is correct or incorrect.
+  - User completes the quiz.
+    => The app displays the user's final quiz score.
 
-=> The app displays flashcards associated with that subject.
-
-Flip Flashcards to Reveal Answers
-
-User opens a saved flashcard.
-
-=> The app displays the question on the front of the flashcard.
-
-User taps the flashcard or selects the "Flip Card" button.
-
-=> The flashcard flips to reveal the corresponding answer.
-
-User selects the "Next" button.
-
-=> The app displays the next flashcard.
-
-
-
-
-Take Multiple-Choice Practice Quizzes
-
-User selects the "Practice Quiz" option.
-
-=> The app retrieves quiz questions from the Open Trivia Database API.
-
-User selects a quiz category and difficulty level.
-
-=> The app displays questions based on the selected options.
-
-User selects an answer from the multiple-choice options.
-
-=> The app indicates whether the selected answer is correct or incorrect.
-
-User completes the quiz.
-
-=> The app displays the user's final quiz score.
-
-
-
-
-
-Track Study Progress
-
-User completes a practice quiz.
-
-=> The app records the user's quiz score.
-
-User navigates to the "Study Progress" section.
-
-=> The app displays previously recorded quiz scores and study progress.
+- Track Study Progress
+  - User completes a practice quiz.
+    => The app records the user's quiz score.
+  - User navigates to the "Study Progress" section.
+    => The app displays previously recorded quiz scores and study progress.
 
 
 
 ## Wireframes
 
 <!-- Add picture of your hand sketched wireframes in this section -->
-<img src="YOUR_WIREFRAME_IMAGE_URL" width=600>
+
+<img width="417" height="330" alt="wireframes_study_buddies" src="https://github.com/user-attachments/assets/231133e0-55eb-4aee-a4b9-b793e7e35c5a" />
+
+
 
 ### [BONUS] Digital Wireframes & Mockups
 
