@@ -51,10 +51,20 @@ Stretch Features:
 
 ### 2. Chosen API(s)
 
-- **list first API endpoint here**
-  - **list associated required feature here**
-  - ...
-- ...
+- Open Trivia Database API – Get Trivia Questions: https://opentdb.com/api.php?amount=5&type=multiple
+  - Supports the optional feature allowing users to take multiple-choice practice quizzes.
+  - Retrieves trivia questions, correct answers, and incorrect answer choices.
+  - Provides question categories and difficulty levels for practice quizzes.
+  - Allows users to select answers and check whether their responses are correct.
+
+- Open Trivia Database API – Get Trivia Categories: https://opentdb.com/api_category.php
+  - Supports the optional feature allowing users to choose a category for their practice quizzes.
+  - Retrieves available trivia categories and their corresponding category IDs.
+
+- Local Device Storage
+  - Supports the required feature allowing users to save and access their created flashcards.
+  - Stores flashcard questions and answers so users can retrieve them when they reopen the app.
+  - Supports viewing and deleting previously saved flashcards.
 
 ### 3. User Interaction
 
