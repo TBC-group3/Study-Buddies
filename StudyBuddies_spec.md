@@ -33,13 +33,21 @@ title: StudyBuddies
 
 Required Features:
 
-- **fill in here**
-- ...
+- Users can create digital flashcards by entering a question and its corresponding answer.
+- Users can save flashcards to access and review them later.
+- Users can view a list of their saved flashcards.
+- Users can select an individual flashcard to view its question and answer.
+- Users can delete flashcards they no longer need.
+- Users can access previously saved flashcards when they reopen the app
 
 Stretch Features:
 
-- **fill in here**
-- ...
+- Users can organize flashcards into different subjects or categories (e.g., Biology, History, and Mathematics).
+- Users can flip flashcards to reveal the answer on the opposite side.
+- Users can take multiple-choice practice quizzes using questions retrieved from an external API.
+- Users can select quiz categories and difficulty levels.
+- Users can view their final quiz scores and track their study progress.
+- Users can search for specific flashcards using keywords or subject categories.
 
 ### 2. Chosen API(s)
 
@@ -52,12 +60,97 @@ Stretch Features:
 
 Required Feature
 
-- **list first user action here**
-  - => **list result of user action here**
-  - ...
-- **list second user action here**
-  - => **list result of user action here**
-  - ...
+- Create Flashcards
+  - User selects the "Create Flashcards" button on the home screen.
+    => The app displays input fields for entering a question and its corresponding answer.
+  - User enters a question and answer into the provided fields.
+    => The information is entered into the flashcard form.
+  - User selects the "Save Flashcard" button.
+    => The flashcard is saved to local device storage.
+    
+- View Saved Flashcards
+  - User selects the "My Flashcards" or "View Flashcards" option.
+    => The app displays a list of previously saved flashcards.
+  - User selects an individual flashcard.
+    => The app displays the selected flashcard's question and answer.
+    
+- Delete Flashcards
+  - User opens their saved flashcard collection.
+    => The app displays their saved flashcards.
+  - User selects the flashcard they want to delete and chooses the "Delete" option.
+    => The selected flashcard is removed from the collection.
+
+- Access Previously Saved Flashcards
+  - User closes and reopens the StudyBuddies app.
+    => Previously saved flashcards are retrieved from local device storage.
+  - User navigates to their flashcard collection.
+    => The app displays their previously saved flashcards.
+
+
+
+Stretch Features (Optional)
+
+- Organize Flashcards by Subject
+  - User selects the "Add Subject" or "Choose Subject" option.
+    => The app displays available subjects or allows the user to create a new subject.
+  - User selects a subject when creating a flashcard.
+
+=> The flashcard is saved under the selected subject.
+
+User selects a subject from their collection.
+
+=> The app displays flashcards associated with that subject.
+
+Flip Flashcards to Reveal Answers
+
+User opens a saved flashcard.
+
+=> The app displays the question on the front of the flashcard.
+
+User taps the flashcard or selects the "Flip Card" button.
+
+=> The flashcard flips to reveal the corresponding answer.
+
+User selects the "Next" button.
+
+=> The app displays the next flashcard.
+
+
+
+
+Take Multiple-Choice Practice Quizzes
+
+User selects the "Practice Quiz" option.
+
+=> The app retrieves quiz questions from the Open Trivia Database API.
+
+User selects a quiz category and difficulty level.
+
+=> The app displays questions based on the selected options.
+
+User selects an answer from the multiple-choice options.
+
+=> The app indicates whether the selected answer is correct or incorrect.
+
+User completes the quiz.
+
+=> The app displays the user's final quiz score.
+
+
+
+
+
+Track Study Progress
+
+User completes a practice quiz.
+
+=> The app records the user's quiz score.
+
+User navigates to the "Study Progress" section.
+
+=> The app displays previously recorded quiz scores and study progress.
+
+
 
 ## Wireframes
 
@@ -77,7 +170,7 @@ For Milestone 2, include **2+ Videos/GIFs** of the build process here!
 
 ## License
 
-Copyright **yyyy** **your name**
+Copyright 2026 TBC Group
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
