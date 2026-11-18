@@ -1,14 +1,14 @@
 # Study-Buddies
 <!-- (This is a comment) INSTRUCTIONS: Go through this page and fill out any **bolded** entries with their correct values.-->
 
-# AND101 Milestone 1 - **Team/App Name**
+# AND101 Milestone 1 - Study-Buddies
 
 Submitted by:
-- **Team Member 1 Name Here**
-- **Team Member 2 Name Here**
-- **etc**
+- Taylor Moss
+- Breanna Taffe
+- Carlita Coleman
 
-Time spent: **X** hours spent in total
+Time spent: 30 hours spent in total
 
 ## Summary
 
@@ -22,7 +22,7 @@ If we had to describe this milestone in three (3) emojis, they would be: **emoji
 
 The following REQUIRED features are completed:
 
-- [ ] Creation of GitHub Organization and Group Project Repo
+- [X] Creation of GitHub Organization and Group Project Repo
 
 The following REQUIRED files are included:
 
