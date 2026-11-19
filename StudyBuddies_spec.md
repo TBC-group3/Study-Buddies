@@ -140,6 +140,8 @@ Stretch Features (Optional)
 
 <img width="417" height="330" alt="wireframes_study_buddies" src="https://github.com/user-attachments/assets/231133e0-55eb-4aee-a4b9-b793e7e35c5a" />
 
+<img width="1920" height="1516" alt="image" src="https://github.com/user-attachments/assets/128a8759-d411-4df4-b654-9c27a46e72bd" />
+
 
 
 ### [BONUS] Digital Wireframes & Mockups
