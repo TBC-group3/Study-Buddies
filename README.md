@@ -43,7 +43,7 @@ The following EXTRA features are implemented:
 
 Here's a Gif that demos all of the app's implemented features:
 
-<img src='https://imgur.com/a/5wXVx6s' title='Video Demo' width='' alt='Video Demo' />
+<img width="470" height="931" alt="SBgroup" src="https://github.com/user-attachments/assets/04294818-0d4d-4227-9ee3-d8f833fd8fdc" />
 
 VIDEO created with **your chosen video tool**
 
