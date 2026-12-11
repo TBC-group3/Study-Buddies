@@ -39,6 +39,14 @@ The following EXTRA features are implemented:
 
 - [ ] List anything else that you added to improve your submission!
 
+## 🎥 Demo Gif/Video
+
+Here's a Gif that demos all of the app's implemented features:
+
+<img src='https://imgur.com/a/5wXVx6s' title='Video Demo' width='' alt='Video Demo' />
+
+VIDEO created with **your chosen video tool**
+
 ## Notes
 
 Here's a place for any other notes on this milestone!
