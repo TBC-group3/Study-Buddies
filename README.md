@@ -1,4 +1,4 @@
-# AND101 Milestone 1 - Study-Buddies
+# AND101 Milestone 3 - Study-Buddies
 
 Submitted by:
 - Taylor Moss
@@ -19,7 +19,7 @@ The following REQUIRED features are completed:
 
 - [X] Creation of GitHub Organization and Group Project Repo
 
-The following REQUIRED files are included:
+The following REQUIRED files/features are included:
 
 - [X] Included 📄 `brainstorming.md`, which contains:
   - [X] Our initial brainstorming ideas (6+ ideas)
@@ -29,15 +29,21 @@ The following REQUIRED files are included:
   - [X] App Overview: Description and evaluation
   - [X] App Spec: User features, Chosen API(s), User Interactions
   - [X] Wireframe image(s)
-
+- [X] Assign features to each member of your group
+- [X] Establish a goal time for completing each feature
+- [X] Updated 📄 `project_spec.md`, which contains:
+  - [X] App Overview (Milestone 1)
+  - [X] App Spec (Milestone 1)
+  - [X] Checked off 2+ completed features
+  - [X] 2+ Videos/GIFs of build progress
+- [X] Our 🎥 Demo Video
+  - [X] We have also added the Demo Video Link to the Group Info Form on the course portal.
+        
 The following BONUS features are implemented:
 
 - [X] Added digital wireframe/mockup image(s)
 - [X] Added a Video/GIF of an interactive prototype
 
-The following EXTRA features are implemented:
-
-- [ ] List anything else that you added to improve your submission!
 
 ## 🎥 Demo Gif/Video
 
