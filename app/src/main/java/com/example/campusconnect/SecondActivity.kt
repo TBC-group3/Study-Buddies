@@ -12,6 +12,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import org.json.JSONArray
 import org.json.JSONObject
+import android.content.Intent
 
 class SecondActivity : AppCompatActivity() {
 
@@ -127,6 +128,15 @@ class SecondActivity : AppCompatActivity() {
                 setBackgroundResource(
                     android.R.drawable.dialog_holo_light_frame
                 )
+            }
+
+            container.setOnClickListener {
+                val intent = Intent(this, FlashcardDetailActivity::class.java)
+
+                intent.putExtra("question", card.question)
+                intent.putExtra("answer", card.answer)
+
+                startActivity(intent)
             }
 
             val question = TextView(this).apply {
